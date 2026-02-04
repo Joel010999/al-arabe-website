@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Shawarma Al Árabe</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Specific styles for menu page */
+        body {
+            background-color: var(--color-bg);
+        }
+
+        .menu-page-header {
+            text-align: center;
+            padding: 40px 20px;
+            background-image: url('assets/hero_background.png');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .menu-page-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+        }
+
+        .menu-header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #fff;
+            font-size: 0.9rem;
+        }
+
+        .menu-section {
+            padding: 40px 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="menu-page-header">
+        <div class="menu-header-content">
+            <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Volver al Inicio</a>
+            <img src="assets/brand_logo.png" alt="Shawarma Al Árabe" style="width: 100px; margin: 0 auto;">
+            <h1 class="section-title" style="margin-top: 20px;">Nuestro Menú</h1>
+        </div>
+    </header>
+
+    <section class="menu-section fade-in">
+        <div class="container">
+            <div class="menu-grid">
+                <!-- Entradas -->
+                <div class="menu-category">
+                    <h3>Entradas</h3>
+                    <div class="menu-item"><span class="menu-item-name">Hummus</span><span
+                            class="menu-item-price">$3500</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Babaganoush</span><span
+                            class="menu-item-price">$3800</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Falafel (4 u.)</span><span
+                            class="menu-item-price">$4200</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Labneh</span><span
+                            class="menu-item-price">$4500</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Keppe Crudo</span><span
+                            class="menu-item-price">$6000</span></div>
+                </div>
+
+                <!-- Shawarmas -->
+                <div class="menu-category">
+                    <h3>Shawarmas</h3>
+                    <div class="menu-item"><span class="menu-item-name">Shawarma de Carne</span><span
+                            class="menu-item-price">$7500</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Shawarma de Pollo</span><span
+                            class="menu-item-price">$6800</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Shawarma Mixto</span><span
+                            class="menu-item-price">$7800</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Shawarma Falafel (Veggie)</span><span
+                            class="menu-item-price">$6500</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Al Plato (Carne/Pollo/Mixto)</span><span
+                            class="menu-item-price">$9500</span></div>
+                </div>
+
+                <!-- Platos Calientes -->
+                <div class="menu-category">
+                    <h3>Platos Calientes</h3>
+                    <div class="menu-item"><span class="menu-item-name">Keppe Frito (al horno)</span><span
+                            class="menu-item-price">$5500</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Fatay (Carne/Verdura)</span><span
+                            class="menu-item-price">$1500 c/u</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Arroz a la Persa</span><span
+                            class="menu-item-price">$4800</span></div>
+                </div>
+
+                <!-- Postres & Bebidas -->
+                <div class="menu-category">
+                    <h3>Postres & Bebidas</h3>
+                    <div class="menu-item"><span class="menu-item-name">Baklawa</span><span
+                            class="menu-item-price">$2200</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Mamul</span><span
+                            class="menu-item-price">$2000</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Gaseosas</span><span
+                            class="menu-item-price">$1800</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Jugos Naturales</span><span
+                            class="menu-item-price">$2500</span></div>
+                    <div class="menu-item"><span class="menu-item-name">Cerveza</span><span
+                            class="menu-item-price">$3500</span></div>
+                </div>
+            </div>
+
+            <p class="menu-notes">
+                * Precios sujetos a cambio<br>
+                * 10% de descuento en efectivo
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p class="copyright">Created by RenderByte | All Right Reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
